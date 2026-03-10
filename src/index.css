@@ -1,0 +1,81 @@
+/* Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a2e1a;
+  color: #d4e8c2;
+  font-family: Georgia, serif;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Task List Page */
+.task-list {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #243d24;
+  border: 1px solid #4a7c4a;
+  border-radius: 10px;
+  padding: 40px;
+}
+
+.task-list h1 {
+  font-size: 4rem;
+  color: #e5ff00;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #4a7c4a;
+  padding-bottom: 12px;
+}
+
+.task-list ul {
+  list-style: none;
+}
+
+.task-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid #3a5e3a;
+}
+
+.task-list li:last-child {
+  border-bottom: none;
+}
+
+.task-list a {
+  color: #a7f278;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+
+.task-list a:hover {
+  color: #0af6df;
+}
+
+/* Task Detail Page */
+
+
+  .task-detail h2 {
+  font-size: 2.5rem;
+  color: #e5ff00;
+  margin-bottom: 16px;
+}
+
+.task-detail a {
+  display: inline-block;
+  background-color: #2a8a7a;
+  color: #ffe94d;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.task-detail a:hover {
+  background-color: #1f6b5e;
+  color: #fff176;
+}
